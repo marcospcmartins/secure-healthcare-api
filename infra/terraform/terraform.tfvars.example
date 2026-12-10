@@ -1,0 +1,7 @@
+environment     = "staging"
+region          = "sa-east-1"
+certificate_arn = "arn:aws:acm:sa-east-1:123456789012:certificate/00000000-0000-0000-0000-000000000000"
+container_image = "123456789012.dkr.ecr.sa-east-1.amazonaws.com/secure-healthcare-api@sha256:<digest>"
+jwt_issuer      = "https://auth.example.com/"
+jwt_jwks_url    = "https://auth.example.com/.well-known/jwks.json"
+db_multi_az     = false # true in production
